@@ -71,6 +71,8 @@ I build **native Android and iOS apps**, **Flutter apps** and **modern web appli
 
 <a href="https://github.com/Ivanmw97/financial-manager"><img src="card-financial.png" width="100%" alt="Financial Manager: track your expenses and manage your budgets. Vue 3, TypeScript, Supabase"></a>
 
+<a href="https://modulumstudio.com"><img src="card-modulum.png" width="100%" alt="Modulum Studio: software built out of curiosity"></a>
+
 <sub><a href="https://ivanmw97.github.io/financial-manager">Financial Manager live demo</a> · Also: <a href="https://github.com/Kompkit">KompKit</a>, a utility kit for Kotlin, TypeScript and Dart (closed).</sub>
 
 ---
@@ -84,7 +86,3 @@ I build **native Android and iOS apps**, **Flutter apps** and **modern web appli
 </picture>
 
 </div>
-
----
-
-<a href="https://modulumstudio.com"><img src="card-modulum.png" width="100%" alt="Modulum Studio: software built out of curiosity"></a>
