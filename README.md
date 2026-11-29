@@ -14,7 +14,7 @@
 
 ### About
 
-I specialize in building **cross-platform mobile** and **modern web applications** with a focus on clean architecture, scalability, and user-centered design. Currently maintaining **[KompKit](https://github.com/kompkit)** — a lightweight open-source utility kit for Android (Kotlin), Web (TypeScript), Flutter (Dart).
+I build **native Android and iOS apps**, **Flutter apps** and **modern web applications**, with a focus on clean architecture, scalability, and user-centered design. My latest app is **[Delyo](https://play.google.com/store/apps/details?id=com.delyo.delyo)**, a padel match tracker available on Google Play.
 
 ---
 
@@ -43,6 +43,7 @@ I specialize in building **cross-platform mobile** and **modern web applications
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
 ![Vue.js](https://img.shields.io/badge/Vue_3-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white)
 ![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Astro](https://img.shields.io/badge/Astro-BC52EE?style=flat-square&logo=astro&logoColor=white)
 
 </td>
 </tr>
@@ -66,11 +67,12 @@ I specialize in building **cross-platform mobile** and **modern web applications
 
 | Project | Description | Tech |
 |---------|-------------|------|
-| **[Delyo](https://github.com/Ivanmw97/Delyo)** | Mobile-first product with premium UX, performance, and scalable architecture | Flutter, Dart |
-| **[KompKit](https://github.com/kompkit)** | Cross-platform utility kit for Android & Web with identical APIs | Kotlin, TypeScript, Dart |
-| **[CryptoTracker](https://github.com/Ivanmw97/CryptoTracker)** | Real-time cryptocurrency tracking app | Kotlin, Compose |
-| **[Financial Manager](https://github.com/Ivanmw97/financial-manager)** | Personal finance tracking web application | Vue 3, TypeScript |
+| **[Delyo](https://play.google.com/store/apps/details?id=com.delyo.delyo)** | Padel match tracker: results, stats, partners and rivals. Private and offline. On Google Play | Flutter, Riverpod, Hive |
+| **[CryptoTracker](https://github.com/Ivanmw97/CryptoTracker)** | Real-time cryptocurrency tracking app for Android | Kotlin, Jetpack Compose |
+| **[Financial Manager](https://github.com/Ivanmw97/financial-manager)** | Personal finance tracking web app ([live demo](https://ivanmw97.github.io/financial-manager)) | Vue 3, TypeScript, Supabase |
 | **[Modulum Studio](https://modulumstudio.com)** | Digital studio for premium web & mobile development | — |
+
+<sub>Also: <a href="https://github.com/Kompkit">KompKit</a>, a utility kit for Kotlin, TypeScript and Dart (closed).</sub>
 
 ---
 
