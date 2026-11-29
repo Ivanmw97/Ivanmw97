@@ -65,14 +65,13 @@ I build **native Android and iOS apps**, **Flutter apps** and **modern web appli
 
 ### Featured Projects
 
-| Project | Description | Tech |
-|---------|-------------|------|
-| **[Delyo](https://play.google.com/store/apps/details?id=com.delyo.delyo)** | Padel match tracker: results, stats, partners and rivals. Private and offline. On Google Play | Flutter, Riverpod, Hive |
-| **[CryptoTracker](https://github.com/Ivanmw97/CryptoTracker)** | Real-time cryptocurrency tracking app for Android | Kotlin, Jetpack Compose |
-| **[Financial Manager](https://github.com/Ivanmw97/financial-manager)** | Personal finance tracking web app ([live demo](https://ivanmw97.github.io/financial-manager)) | Vue 3, TypeScript, Supabase |
-| **[Modulum Studio](https://modulumstudio.com)** | Digital studio for premium web & mobile development | — |
+<a href="https://play.google.com/store/apps/details?id=com.delyo.delyo"><img src="card-delyo.png" width="100%" alt="Delyo: padel match tracker with results, stats, partners and rivals. Flutter, Riverpod, Hive. Get it on Google Play"></a>
 
-<sub>Also: <a href="https://github.com/Kompkit">KompKit</a>, a utility kit for Kotlin, TypeScript and Dart (closed).</sub>
+<a href="https://github.com/Ivanmw97/CryptoTracker"><img src="card-cryptotracker.png" width="100%" alt="CryptoTracker: live prices, charts and favorites in a native Android app. Kotlin, Jetpack Compose"></a>
+
+<a href="https://github.com/Ivanmw97/financial-manager"><img src="card-financial.png" width="100%" alt="Financial Manager: track your expenses and manage your budgets. Vue 3, TypeScript, Supabase"></a>
+
+<sub><a href="https://ivanmw97.github.io/financial-manager">Financial Manager live demo</a> · Also: <a href="https://github.com/Kompkit">KompKit</a>, a utility kit for Kotlin, TypeScript and Dart (closed).</sub>
 
 ---
 
@@ -88,10 +87,4 @@ I build **native Android and iOS apps**, **Flutter apps** and **modern web appli
 
 ---
 
-<div align="center">
-
-*"From web to mobile, we build innovative digital solutions for the modern world."*
-
-**[Modulum Studio](https://modulumstudio.com)**
-
-</div>
+<a href="https://modulumstudio.com"><img src="card-modulum.png" width="100%" alt="Modulum Studio: software built out of curiosity"></a>
