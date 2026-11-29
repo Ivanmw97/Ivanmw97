@@ -14,7 +14,11 @@
 
 ### About
 
-I build **native Android and iOS apps**, **Flutter apps** and **modern web applications**, with a focus on clean architecture, scalability, and user-centered design. My latest app is **[Delyo](https://play.google.com/store/apps/details?id=com.delyo.delyo)**, a padel match tracker available on Google Play.
+I'm a software developer based in Tenerife with 5+ years of experience. Mobile is my home ground, but I like owning the whole product, from the app to the backend and the web.
+
+I also run **[Modulum Studio](https://modulumstudio.com)**, my space for building things out of curiosity. My latest app is **[Delyo](https://play.google.com/store/apps/details?id=com.delyo.delyo)**, a padel match tracker available on Google Play.
+
+Spanish & Swedish (native) · English (professional) · German (basic)
 
 ---
 
