@@ -24,7 +24,7 @@ Spanish & Swedish (native) · English (professional) · German (basic)
 
 ### Tech Stack
 
-<img src="card-stack.png" width="100%" alt="Android: Kotlin, Java, Jetpack Compose. iOS: Swift, SwiftUI. Cross-platform: Flutter, Dart, React Native. Web: TypeScript, Vue, React, Next.js, Astro. Backend: Kotlin, Ktor, REST APIs, PostgreSQL, Docker, Supabase.">
+<img src="card-stack.png" width="100%" alt="Android: Kotlin, Java, Jetpack Compose. iOS: Swift, SwiftUI. Cross-platform: Flutter, Dart, React Native. Web: TypeScript, Vue, React, Next.js, Astro. Backend: Kotlin, Ktor, REST APIs, PostgreSQL, Docker, Supabase, Firebase.">
 
 ---
 
