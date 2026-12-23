@@ -34,7 +34,7 @@ Spanish & Swedish (native) · English (professional) · German (basic)
 
 <a href="https://github.com/Ivanmw97/CryptoTracker"><img src="card-cryptotracker.png" width="100%" alt="CryptoTracker: live prices, charts and favorites in a native Android app. Kotlin, Jetpack Compose"></a>
 
-<a href="https://github.com/Ivanmw97/cuadra"><img src="card-financial.png" width="100%" alt="Cuadra: track your expenses and manage your budgets. Vue 3, TypeScript, Firebase"></a>
+<a href="https://github.com/Ivanmw97/cuadra"><img src="card-cuadra.png" width="100%" alt="Cuadra: your money, in order. Accounts, budgets and shared spending. Vue 3, TypeScript, Firebase"></a>
 
 <a href="https://modulumstudio.com"><img src="card-modulum.png" width="100%" alt="Modulum Studio: software built out of curiosity"></a>
 
