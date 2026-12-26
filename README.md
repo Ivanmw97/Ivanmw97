@@ -32,6 +32,8 @@ Spanish & Swedish (native) · English (professional) · German (basic)
 
 <a href="https://play.google.com/store/apps/details?id=com.delyo.delyo"><img src="card-delyo.png" width="100%" alt="Delyo: padel match tracker with results, stats, partners and rivals. Flutter, Riverpod, Hive. Get it on Google Play"></a>
 
+<a href="https://github.com/Ivanmw97/cuadra-app"><img src="card-cuadra-mobile.png" width="100%" alt="Cuadra Mobile app: your money, in your pocket. Accounts, budgets and shared spending in light and dark. Flutter, Riverpod, Firebase"></a>
+
 <a href="https://github.com/Ivanmw97/CryptoTracker"><img src="card-cryptotracker.png" width="100%" alt="CryptoTracker: live prices, charts and favorites in a native Android app. Kotlin, Jetpack Compose"></a>
 
 <a href="https://github.com/Ivanmw97/cuadra"><img src="card-cuadra.png" width="100%" alt="Cuadra: your money, in order. Accounts, budgets and shared spending. Vue 3, TypeScript, Firebase"></a>
